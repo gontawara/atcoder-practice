@@ -1,0 +1,15 @@
+# --- 自動取得物はローカルのみ（AtCoderの著作物のため公開リポに含めない） ---
+problem.md
+editorial.md
+contest.md
+
+# --- Claude生成の復習資料はローカルのみ ---
+review/
+
+# --- acc/oj が取得するテストケース（同じくAtCoder配布物） ---
+test/
+tests/
+
+# --- その他 ---
+__pycache__/
+.DS_Store
