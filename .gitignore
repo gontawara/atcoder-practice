@@ -10,6 +10,9 @@ review/
 test/
 tests/
 
+# --- エディタ設定（個人環境固有のため公開しない） ---
+.vscode/
+
 # --- その他 ---
 __pycache__/
 .DS_Store
